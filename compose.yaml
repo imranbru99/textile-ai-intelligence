@@ -1,0 +1,41 @@
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:8060:8000"]
+    volumes:
+      - .:/app
+      - dependencies:/app/vendor
+    environment:
+      DB_CONNECTION: mysql
+      DB_HOST: mysql
+      DB_DATABASE: textile
+      DB_USERNAME: textile
+      DB_PASSWORD: local_textile
+      REDIS_HOST: redis
+      CACHE_STORE: redis
+      QUEUE_CONNECTION: redis
+      APP_URL: http://localhost:8060
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    command: sh -c 'until test -f vendor/.configured; do sleep 1; done; php artisan horizon & exec php artisan serve --host=0.0.0.0'
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: textile
+      MYSQL_USER: textile
+      MYSQL_PASSWORD: local_textile
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes: ["data:/var/lib/mysql"]
+    healthcheck:
+      test: ["CMD", "mysql", "-utextile", "-plocal_textile", "-e", "SELECT 1"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+  redis:
+    image: redis:7-alpine
+volumes:
+  dependencies:
+  data:
