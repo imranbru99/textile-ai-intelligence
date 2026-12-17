@@ -255,3 +255,24 @@ Factory teams can contribute anonymized workflow examples, buyer-rule edge cases
 ## License and limitations
 
 Released under the [MIT License](LICENSE). The demo uses fictional data. No hosted public trial, trained detector or production deployment is included in this release. **The application is not certified for production quality decisions.** Validate scoring, equipment calibration, buyer requirements, security and human approval procedures before operational use.
+
+---
+
+## 🤝 Let's Connect & Collaborate
+
+I am open to **Senior Remote Full-Stack Roles**, **AI Platform Architecture Contracts**, and **Enterprise Technical Advisory**.
+
+**Timezone:** UTC+6 (Dhaka / Rangpur, Bangladesh) — Flexible overlap with US, UK, and European business hours.
+
+**Delivery Mode:** Async-ready, Slack, Discord, Jira, GitHub, and production-first accountability.
+
+| Channel | Address / Handle | Quick Action |
+| --- | --- | --- |
+| 🌐 Primary Portfolio | imrandev.bd | [Visit Site ↗](https://imrandev.bd/) |
+| 📦 Packagist Packages | packagist.org/packages/imrandevbd/ | [View Packages ↗](https://packagist.org/packages/imrandevbd/) |
+| 💼 LinkedIn Profile | linkedin.com/in/imranbru99 | [Connect ↗](https://www.linkedin.com/in/imranbru99/) |
+| 🐙 GitHub Profile | github.com/imranbru99 | [Follow ↗](https://github.com/imranbru99) |
+| 💬 WhatsApp Direct | +880 1576-918420 | [Chat Now ↗](https://wa.me/8801576918420) |
+| 📧 Direct Email | me@imrandev.bd | [Send Email ↗](mailto:me@imrandev.bd) |
+| 🐦 X (Twitter) | @imrandev_bd | [Follow ↗](https://x.com/imrandev_bd) |
+| 📺 YouTube Tech | @ImranDevBD | [Subscribe ↗](https://www.youtube.com/@ImranDevBD?sub_confirmation=1) |
