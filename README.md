@@ -146,7 +146,7 @@ flowchart LR
 
 - Session and email authentication, seven seeded accounts, permission checks, factory scope and policies.
 - Configurable module access, persisted settings, activity history, English and Bangla labels, metric and imperial preferences.
-- Docker Compose, MySQL, Redis, Horizon and continuous integration checks.
+- Docker Compose, MySQL, Redis, Horizon and local verification checks.
 
 ### 2 · Master data and traceability
 
@@ -197,7 +197,7 @@ flowchart LR
 | Application | PHP 8.4 in Docker, Laravel 13, Filament 5, Livewire 4, Blade |
 | Data and background work | MySQL 8.4, Redis 7, Laravel Horizon |
 | Access and audit | Spatie Laravel Permission and Activitylog |
-| Verification | Pest, isolated SQLite, Laravel Pint, Composer audit, GitHub Actions with Semgrep |
+| Verification | Pest, isolated SQLite, Laravel Pint, Composer audit |
 
 ### Find your way around
 
@@ -208,7 +208,7 @@ flowchart LR
 | [Module defaults](config/modules.php) · [Roles](config/textile.php) | Availability, demo configuration and permissions |
 | [Seeders](database/seeders) | Fictional factory and role accounts |
 | [Language files](lang) · [Views](resources/views) | English and Bangla copy and interfaces |
-| [Tests](tests) · [CI](.github/workflows/ci.yml) | Access, preferences, audit, translations and automated checks |
+| [Tests](tests) | Access, preferences, audit, translations and automated checks |
 | [Architecture and ERD](docs/PLAN.md) · [Decisions](docs/DECISIONS.md) · [Progress](docs/PROGRESS.md) | Design, trade-offs and verification history |
 
 ### Configuration and login
